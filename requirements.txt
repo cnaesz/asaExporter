@@ -1,0 +1,16 @@
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-dotenv==1.2.4
+python-multipart==0.0.34
+cryptography==51.0.1
+passlib==1.9.6
+python-jose==3.5.0
+sqlalchemy==2.1.10
+fastapi==0.168.0
+uvicorn==0.56.0
+annotated-types>=0.6.0
+pydantic-core==2.50.5
+typing-extensions>=4.16.0
+typing-inspection>=0.4.4
+email-validator>=2.0.0
+tzdata

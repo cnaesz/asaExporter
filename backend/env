@@ -1,0 +1,17 @@
+# Database
+DATABASE_URL=sqlite:///./ticket_manager.db
+# برای PostgreSQL استفاده کنید:
+# DATABASE_URL=postgresql://user:password@localhost/ticket_manager
+
+# JWT
+SECRET_KEY=your-secret-key-change-this-in-production
+ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=30
+
+# App
+APP_NAME=Ticket Manager
+DEBUG=True
+
+# SMS (تا زمانی که سرویس مشخص شود)
+SMS_API_KEY=placeholder
+SMS_ENABLED=False
